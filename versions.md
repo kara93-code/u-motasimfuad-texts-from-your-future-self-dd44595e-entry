@@ -25,4 +25,4 @@ Why: a warning with a real consequence, twist is a nickname that sticks for five
 ## Notes
 
 - All three are single lines, 130–143 characters, no setup outside the message.
-- main.ts currently ships version A; it will be revised to the specialist's pick before submit.
+- main.ts ships version B (plastic cactus, 130 chars) as picked by the specialist; it was revised from version A in a separate step.
