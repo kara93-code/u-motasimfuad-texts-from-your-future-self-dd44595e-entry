@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/kara93-code/u-motasimfuad-texts-from-your-future-self-dd44595e-entry/rank.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-texts-from-your-future-self-dd44595e)
 [![reward](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/kara93-code/u-motasimfuad-texts-from-your-future-self-dd44595e-entry/reward.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-texts-from-your-future-self-dd44595e)
 
-One funny text message from your future self, under 200 characters: a warning about an airport souvenir mug that leaks, gets its stain named Gary, and outlives two relationships.
+One funny text message from your future self, under 200 characters: stop watering the cactus — it's plastic, and you've been apologizing to it every Sunday since March.
 
 ## Run it
 
